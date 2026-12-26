@@ -1,0 +1,25 @@
+# Reference of the default parameters (the source of truth is src/safenav/config.py).
+spec:
+  d_collision: 0.4   # R1 [m]
+  d_safe: 0.6        # R2 [m]
+  d_slow: 1.5        # R3 radius [m]
+  v_slow: 0.5        # R3 speed limit [m/s]
+  goal_tol: 0.4
+  t_max: 30.0
+env:
+  arena: 10.0
+  dt: 0.1
+  n_peds: 6
+  ped_speed: [0.3, 1.2]
+  v_range: [-0.3, 1.0]
+  w_max: 1.5
+  a_max: 1.5
+  alpha_max: 6.0
+shield:
+  horizon: 15
+  n_v: 9
+  n_w: 11
+  eps0: 0.10   # assumed perception error bound (A2)
+  dv: 0.25     # assumed pedestrian velocity error bound (A1)
+  slow_buffer: 0.8
+  wall_margin: 0.1

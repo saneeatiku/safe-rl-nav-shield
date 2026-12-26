@@ -1,0 +1,26 @@
+{
+  "rl/random": {
+    "budget": 400,
+    "violating_fraction": 0.5825,
+    "best_robustness": -0.3714914161004525,
+    "first_violation_at": 2
+  },
+  "rl/cem": {
+    "budget": 400,
+    "violating_fraction": 0.525,
+    "best_robustness": -0.3643119701760016,
+    "first_violation_at": 1
+  },
+  "rl+shield/random": {
+    "budget": 400,
+    "violating_fraction": 0.1775,
+    "best_robustness": -0.29220862552371096,
+    "first_violation_at": 1
+  },
+  "rl+shield/cem": {
+    "budget": 400,
+    "violating_fraction": 0.1975,
+    "best_robustness": -0.28854734167829155,
+    "first_violation_at": 3
+  }
+}
