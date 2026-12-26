@@ -4,7 +4,7 @@ title: "safenav: runtime-verified safety shield for learned robot navigation"
 type: software
 version: 0.1.0
 authors:
-  - family-names: "Name"
-    given-names: "Your"
+  - family-names: "Abdullahi"
+    given-names: "Sani Atiku"
 license: MIT
-repository-code: "https://github.com/YOUR-USERNAME/safe-rl-nav-shield"
+repository-code: "https://github.com/saneeatiku/safe-rl-nav-shield"
